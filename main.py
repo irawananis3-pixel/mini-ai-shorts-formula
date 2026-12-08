@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "HOOK 0-2s: alarm 06:00, balance +; 'My AI farmed all night \u2014 see 2AM.' CAPS: word-by-word, bold white, $ yellow (money pops). BEATS: 0-5 alarm; 5-12 02:00; 12-19 03:30; 19-24 05:00; 24-27 fail; 27-30 balance, 'Tomorrow: did it sell?' TOOLS: CapCut caps, 11Labs voice, 1.25x cut."
+ENTRY = "HOOK 0-2s: phone alarm 06:00, balance +$? 'My AI farmed all night-see 2AM.' CAPS: word-by-word, bold white bottom, $ yellow=money. BEATS: 0-5 alarm; 5-12 02:00; 12-19 03:30 REHOOK; 19-24 05:00; 24-27 fail; 27-30 balance, 'Tomorrow: did it sell?' TOOLS: CapCut caps, 11Labs, 1.25x."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
